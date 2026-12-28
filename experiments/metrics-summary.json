@@ -1,0 +1,1444 @@
+{
+  "base": {
+    "audio_seconds": 83.816,
+    "median_seconds": 9.555310085000087,
+    "max_rss_kib": 293848,
+    "model_bytes": 73218466,
+    "exact_agreement": 18,
+    "times_seconds": [
+      9.555310085000087,
+      10.36903208900003,
+      8.03214664799998
+    ]
+  },
+  "base-repeat": {
+    "audio_seconds": 83.816,
+    "median_seconds": 3.816451661999963,
+    "max_rss_kib": 294880,
+    "model_bytes": 73218466,
+    "exact_agreement": 18,
+    "times_seconds": [
+      3.9426769489999742,
+      3.816451661999963,
+      3.476910994999912
+    ]
+  },
+  "both": {
+    "audio_seconds": 83.816,
+    "median_seconds": 8.255877060000103,
+    "max_rss_kib": 294572,
+    "model_bytes": 73232736,
+    "exact_agreement": 17,
+    "times_seconds": [
+      4.327677832999939,
+      8.98669251199999,
+      8.255877060000103
+    ]
+  },
+  "both-repeat": {
+    "audio_seconds": 83.816,
+    "median_seconds": 2.6916945639999312,
+    "max_rss_kib": 294560,
+    "model_bytes": 73232736,
+    "exact_agreement": 17,
+    "times_seconds": [
+      2.6916945639999312,
+      3.125086617000079,
+      1.8479193040000155
+    ]
+  },
+  "joiner": {
+    "audio_seconds": 83.816,
+    "median_seconds": 3.968260783000005,
+    "max_rss_kib": 293932,
+    "model_bytes": 73219503,
+    "exact_agreement": 18,
+    "times_seconds": [
+      2.893074449000096,
+      3.968260783000005,
+      4.9734932789999675
+    ]
+  },
+  "softplus-demo": {
+    "audio_seconds": 83.816,
+    "median_seconds": 14.603853235000088,
+    "max_rss_kib": 250424,
+    "model_bytes": 73214553,
+    "exact_agreement": 18,
+    "times_seconds": [
+      14.603853235000088
+    ]
+  },
+  "formula_search": {
+    "a": 20.0,
+    "b": 7.5,
+    "clip_input": 3.5,
+    "grid_max_abs_error": 0.005448673091843825,
+    "rewritten": {
+      "encoder": 16,
+      "joiner": 1
+    },
+    "scope": "both"
+  },
+  "coalescing": {
+    "replaced_matmuls": 48,
+    "grouped_matmuls": 22,
+    "removed_matmul_calls": 26,
+    "weights_same_math": true
+  },
+  "softplus_rewrite": {
+    "patterns": 4,
+    "removed_operator_calls": 28,
+    "note": "real algebra equality, float implementations may differ"
+  },
+  "encoder-profile": {
+    "base": {
+      "profile_op_us": {
+        "Unsqueeze": 166418,
+        "Conv": 602449,
+        "ReorderOutput": 132268,
+        "Sub": 571767,
+        "Abs": 86467,
+        "Neg": 39752,
+        "Exp": 151950,
+        "Add": 446105,
+        "Log": 428687,
+        "Max": 35687,
+        "Mul": 331005,
+        "ReorderInput": 24003,
+        "Shape": 99051,
+        "Gather": 202588,
+        "Concat": 141275,
+        "Transpose": 231948,
+        "Reshape": 96530,
+        "DynamicQuantizeMatMul": 1202801,
+        "Pow": 33658,
+        "ReduceMean": 16659,
+        "Slice": 175371,
+        "GreaterOrEqual": 3773,
+        "If": 17904,
+        "Div": 25054,
+        "DynamicQuantizeLinear": 17284,
+        "MatMulIntegerToFloat": 158464,
+        "MatMul": 180032,
+        "Range": 14020,
+        "Tile": 10306,
+        "GatherElements": 41003,
+        "Equal": 120351,
+        "Where": 648771,
+        "Expand": 30897,
+        "Softmax": 30230,
+        "Tanh": 9589,
+        "Sigmoid": 43625,
+        "ConstantOfShape": 9594,
+        "ReduceSum": 11046,
+        "Cast": 180
+      },
+      "profile_counts": {
+        "Unsqueeze": 8569,
+        "Conv": 722,
+        "ReorderOutput": 95,
+        "Sub": 7144,
+        "Abs": 76,
+        "Neg": 76,
+        "Exp": 1596,
+        "Add": 6707,
+        "Log": 1596,
+        "Max": 76,
+        "Mul": 7049,
+        "ReorderInput": 57,
+        "Shape": 4807,
+        "Gather": 8132,
+        "Concat": 4655,
+        "Transpose": 4313,
+        "Reshape": 4408,
+        "DynamicQuantizeMatMul": 4598,
+        "Pow": 646,
+        "ReduceMean": 323,
+        "Slice": 3819,
+        "GreaterOrEqual": 133,
+        "If": 114,
+        "Div": 1178,
+        "DynamicQuantizeLinear": 418,
+        "MatMulIntegerToFloat": 912,
+        "MatMul": 1520,
+        "Range": 627,
+        "Tile": 304,
+        "GatherElements": 304,
+        "Equal": 1748,
+        "Where": 2660,
+        "Expand": 836,
+        "Softmax": 304,
+        "Tanh": 304,
+        "Sigmoid": 608,
+        "ConstantOfShape": 57,
+        "ReduceSum": 114,
+        "Cast": 19
+      },
+      "op_total_us": 6588562
+    }
+  },
+  "encoder-profile-joint": {
+    "base": {
+      "profile_op_us": {
+        "Unsqueeze": 256931,
+        "Conv": 773938,
+        "ReorderOutput": 168508,
+        "Sub": 788702,
+        "Abs": 104103,
+        "Neg": 38828,
+        "Exp": 171037,
+        "Add": 634761,
+        "Log": 680508,
+        "Max": 51758,
+        "Mul": 503983,
+        "ReorderInput": 44966,
+        "Shape": 169835,
+        "Gather": 300219,
+        "Concat": 211498,
+        "Transpose": 358984,
+        "Reshape": 161240,
+        "DynamicQuantizeMatMul": 1576044,
+        "Pow": 57633,
+        "ReduceMean": 26043,
+        "Slice": 272647,
+        "GreaterOrEqual": 13616,
+        "If": 25356,
+        "Div": 38689,
+        "DynamicQuantizeLinear": 32985,
+        "MatMulIntegerToFloat": 211666,
+        "MatMul": 280405,
+        "Range": 25521,
+        "Tile": 22126,
+        "GatherElements": 81992,
+        "Equal": 185408,
+        "Where": 875277,
+        "Expand": 33022,
+        "Softmax": 43276,
+        "Tanh": 16375,
+        "Sigmoid": 39203,
+        "ConstantOfShape": 895,
+        "ReduceSum": 9916,
+        "Cast": 249
+      },
+      "profile_counts": {
+        "Unsqueeze": 8569,
+        "Conv": 722,
+        "ReorderOutput": 95,
+        "Sub": 7144,
+        "Abs": 76,
+        "Neg": 76,
+        "Exp": 1596,
+        "Add": 6707,
+        "Log": 1596,
+        "Max": 76,
+        "Mul": 7049,
+        "ReorderInput": 57,
+        "Shape": 4807,
+        "Gather": 8132,
+        "Concat": 4655,
+        "Transpose": 4313,
+        "Reshape": 4408,
+        "DynamicQuantizeMatMul": 4598,
+        "Pow": 646,
+        "ReduceMean": 323,
+        "Slice": 3819,
+        "GreaterOrEqual": 133,
+        "If": 114,
+        "Div": 1178,
+        "DynamicQuantizeLinear": 418,
+        "MatMulIntegerToFloat": 912,
+        "MatMul": 1520,
+        "Range": 627,
+        "Tile": 304,
+        "GatherElements": 304,
+        "Equal": 1748,
+        "Where": 2660,
+        "Expand": 836,
+        "Softmax": 304,
+        "Tanh": 304,
+        "Sigmoid": 608,
+        "ConstantOfShape": 57,
+        "ReduceSum": 114,
+        "Cast": 19
+      },
+      "op_total_us": 9288143
+    },
+    "candidate": {
+      "profile_op_us": {
+        "Unsqueeze": 91250,
+        "Conv": 334665,
+        "ReorderOutput": 33096,
+        "Sub": 264279,
+        "Abs": 30434,
+        "Neg": 17275,
+        "Exp": 53920,
+        "Add": 215040,
+        "Log": 246671,
+        "Max": 15460,
+        "Mul": 195191,
+        "ReorderInput": 13504,
+        "Shape": 56196,
+        "Gather": 84667,
+        "Concat": 69274,
+        "Transpose": 106912,
+        "Reshape": 58633,
+        "DynamicQuantizeMatMul": 566562,
+        "Pow": 23907,
+        "ReduceMean": 5756,
+        "Slice": 90725,
+        "GreaterOrEqual": 1332,
+        "If": 8705,
+        "Div": 16818,
+        "DynamicQuantizeLinear": 12918,
+        "MatMulInteger": 50886,
+        "Split": 25256,
+        "Cast": 16189,
+        "MatMul": 85080,
+        "Range": 8492,
+        "Tile": 6520,
+        "GatherElements": 21232,
+        "Equal": 55575,
+        "Where": 307211,
+        "Expand": 16032,
+        "Softmax": 16306,
+        "Tanh": 9625,
+        "Sigmoid": 15413,
+        "ConstantOfShape": 810,
+        "ReduceSum": 8513
+      },
+      "profile_counts": {
+        "Unsqueeze": 8569,
+        "Conv": 722,
+        "ReorderOutput": 95,
+        "Sub": 7144,
+        "Abs": 76,
+        "Neg": 76,
+        "Exp": 1596,
+        "Add": 7315,
+        "Log": 1596,
+        "Max": 76,
+        "Mul": 8873,
+        "ReorderInput": 57,
+        "Shape": 4807,
+        "Gather": 8132,
+        "Concat": 4655,
+        "Transpose": 4313,
+        "Reshape": 4408,
+        "DynamicQuantizeMatMul": 4598,
+        "Pow": 646,
+        "ReduceMean": 323,
+        "Slice": 3819,
+        "GreaterOrEqual": 133,
+        "If": 114,
+        "Div": 1178,
+        "DynamicQuantizeLinear": 418,
+        "MatMulInteger": 418,
+        "Split": 418,
+        "Cast": 931,
+        "MatMul": 1520,
+        "Range": 627,
+        "Tile": 304,
+        "GatherElements": 304,
+        "Equal": 1748,
+        "Where": 2660,
+        "Expand": 836,
+        "Softmax": 304,
+        "Tanh": 304,
+        "Sigmoid": 608,
+        "ConstantOfShape": 57,
+        "ReduceSum": 114
+      },
+      "op_total_us": 3256330
+    },
+    "agreement": {
+      "all_exact": true,
+      "max_absolute_error": 0.0
+    }
+  },
+  "encoder-profile-softplus": {
+    "base": {
+      "profile_op_us": {
+        "Unsqueeze": 353975,
+        "Conv": 1351509,
+        "ReorderOutput": 256589,
+        "Sub": 1328208,
+        "Abs": 161450,
+        "Neg": 97160,
+        "Exp": 332790,
+        "Add": 977081,
+        "Log": 1321225,
+        "Max": 109081,
+        "Mul": 714086,
+        "ReorderInput": 66269,
+        "Shape": 233581,
+        "Gather": 421195,
+        "Concat": 296306,
+        "Transpose": 476974,
+        "Reshape": 210888,
+        "DynamicQuantizeMatMul": 2656450,
+        "Pow": 75189,
+        "ReduceMean": 45231,
+        "Slice": 411743,
+        "GreaterOrEqual": 4692,
+        "If": 66979,
+        "Div": 81949,
+        "DynamicQuantizeLinear": 44505,
+        "MatMulIntegerToFloat": 396306,
+        "MatMul": 531392,
+        "Range": 44033,
+        "Tile": 22220,
+        "GatherElements": 128759,
+        "Equal": 238019,
+        "Where": 1177500,
+        "Expand": 79021,
+        "Softmax": 85968,
+        "Tanh": 20019,
+        "Sigmoid": 51162,
+        "ConstantOfShape": 1053,
+        "ReduceSum": 24763,
+        "Cast": 203
+      },
+      "profile_counts": {
+        "Unsqueeze": 8569,
+        "Conv": 722,
+        "ReorderOutput": 95,
+        "Sub": 7144,
+        "Abs": 76,
+        "Neg": 76,
+        "Exp": 1596,
+        "Add": 6707,
+        "Log": 1596,
+        "Max": 76,
+        "Mul": 7049,
+        "ReorderInput": 57,
+        "Shape": 4807,
+        "Gather": 8132,
+        "Concat": 4655,
+        "Transpose": 4313,
+        "Reshape": 4408,
+        "DynamicQuantizeMatMul": 4598,
+        "Pow": 646,
+        "ReduceMean": 323,
+        "Slice": 3819,
+        "GreaterOrEqual": 133,
+        "If": 114,
+        "Div": 1178,
+        "DynamicQuantizeLinear": 418,
+        "MatMulIntegerToFloat": 912,
+        "MatMul": 1520,
+        "Range": 627,
+        "Tile": 304,
+        "GatherElements": 304,
+        "Equal": 1748,
+        "Where": 2660,
+        "Expand": 836,
+        "Softmax": 304,
+        "Tanh": 304,
+        "Sigmoid": 608,
+        "ConstantOfShape": 57,
+        "ReduceSum": 114,
+        "Cast": 19
+      },
+      "op_total_us": 14895523
+    },
+    "candidate": {
+      "profile_op_us": {
+        "Unsqueeze": 252182,
+        "Conv": 1122940,
+        "ReorderOutput": 178199,
+        "Sub": 993731,
+        "Softplus": 1683790,
+        "Mul": 655069,
+        "ReorderInput": 66324,
+        "Add": 702354,
+        "Shape": 192594,
+        "Gather": 301925,
+        "Concat": 193074,
+        "Transpose": 463351,
+        "Reshape": 150279,
+        "DynamicQuantizeMatMul": 2617371,
+        "Pow": 62157,
+        "ReduceMean": 17110,
+        "Slice": 266472,
+        "GreaterOrEqual": 1900,
+        "If": 20372,
+        "Div": 39564,
+        "DynamicQuantizeLinear": 22978,
+        "MatMulIntegerToFloat": 294960,
+        "MatMul": 363008,
+        "Range": 24250,
+        "Tile": 4558,
+        "GatherElements": 98819,
+        "Equal": 214254,
+        "Where": 1045935,
+        "Expand": 58721,
+        "Softmax": 62972,
+        "Exp": 179516,
+        "Log": 811473,
+        "Tanh": 25763,
+        "Sigmoid": 50773,
+        "ConstantOfShape": 832,
+        "ReduceSum": 9862,
+        "Cast": 314
+      },
+      "profile_counts": {
+        "Unsqueeze": 8569,
+        "Conv": 722,
+        "ReorderOutput": 95,
+        "Sub": 7068,
+        "Softplus": 76,
+        "Mul": 7049,
+        "ReorderInput": 57,
+        "Add": 6555,
+        "Shape": 4807,
+        "Gather": 8132,
+        "Concat": 4655,
+        "Transpose": 4313,
+        "Reshape": 4408,
+        "DynamicQuantizeMatMul": 4598,
+        "Pow": 646,
+        "ReduceMean": 323,
+        "Slice": 3819,
+        "GreaterOrEqual": 133,
+        "If": 114,
+        "Div": 1178,
+        "DynamicQuantizeLinear": 418,
+        "MatMulIntegerToFloat": 912,
+        "MatMul": 1520,
+        "Range": 627,
+        "Tile": 304,
+        "GatherElements": 304,
+        "Equal": 1748,
+        "Where": 2660,
+        "Expand": 836,
+        "Softmax": 304,
+        "Exp": 1520,
+        "Log": 1520,
+        "Tanh": 304,
+        "Sigmoid": 608,
+        "ConstantOfShape": 57,
+        "ReduceSum": 114,
+        "Cast": 19
+      },
+      "op_total_us": 13249746
+    },
+    "agreement": {
+      "all_exact": false,
+      "max_absolute_error": 0.283668577671051
+    }
+  },
+  "rank-audit": [
+    {
+      "name": "/encoder_embed/out/MatMul_quant",
+      "shape": [
+        2432,
+        192
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.5394736842105263,
+          "relative_frobenius_error": 0.43560445302584677
+        },
+        {
+          "rank": 144,
+          "params_ratio": 0.8092105263157895,
+          "relative_frobenius_error": 0.21062151686677275
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/self_attn_weights/in_proj/MatMul_quant",
+      "shape": [
+        192,
+        272
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.8529411764705882,
+          "relative_frobenius_error": 0.23153692817736565
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.2794117647058822,
+          "relative_frobenius_error": 0.09612006572308276
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/feed_forward1/in_proj/MatMul_quant",
+      "shape": [
+        192,
+        384
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.75,
+          "relative_frobenius_error": 0.3278586328436189
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.125,
+          "relative_frobenius_error": 0.14244660743120674
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/feed_forward1/out_proj/MatMul_quant",
+      "shape": [
+        384,
+        192
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.75,
+          "relative_frobenius_error": 0.3168778096865513
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.125,
+          "relative_frobenius_error": 0.14807982516192153
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/nonlin_attention/in_proj/MatMul_quant",
+      "shape": [
+        192,
+        432
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.7222222222222222,
+          "relative_frobenius_error": 0.3235365094828139
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.0833333333333333,
+          "relative_frobenius_error": 0.15315727847496366
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/conv_module1/out_proj/MatMul_quant",
+      "shape": [
+        192,
+        192
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.23249000985746657
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.5,
+          "relative_frobenius_error": 0.06833267007024697
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/feed_forward2/in_proj/MatMul_quant",
+      "shape": [
+        192,
+        512
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.6875,
+          "relative_frobenius_error": 0.40351069058553624
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.03125,
+          "relative_frobenius_error": 0.20801349578212872
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/feed_forward2/out_proj/MatMul_quant",
+      "shape": [
+        512,
+        192
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.6875,
+          "relative_frobenius_error": 0.4056322055361016
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.03125,
+          "relative_frobenius_error": 0.21496476859344915
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/feed_forward3/in_proj/MatMul_quant",
+      "shape": [
+        192,
+        640
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.65,
+          "relative_frobenius_error": 0.4331187633036746
+        },
+        {
+          "rank": 144,
+          "params_ratio": 0.975,
+          "relative_frobenius_error": 0.23505255413553552
+        }
+      ]
+    },
+    {
+      "name": "/encoder/0/layers.0/feed_forward3/out_proj/MatMul_quant",
+      "shape": [
+        640,
+        192
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.65,
+          "relative_frobenius_error": 0.4120305297013538
+        },
+        {
+          "rank": 144,
+          "params_ratio": 0.975,
+          "relative_frobenius_error": 0.2248525525498704
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/self_attn_weights/in_proj/MatMul_quant",
+      "shape": [
+        256,
+        272
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.9705882352941176,
+          "relative_frobenius_error": 0.14388761838910044
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.4558823529411764,
+          "relative_frobenius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/feed_forward1/in_proj/MatMul_quant",
+      "shape": [
+        256,
+        576
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.7222222222222222,
+          "relative_frobenius_error": 0.27894514149288185
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.0833333333333333,
+          "relative_frobenius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/feed_forward1/out_proj/MatMul_quant",
+      "shape": [
+        576,
+        256
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.7222222222222222,
+          "relative_frobenius_error": 0.3881451720489337
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.0833333333333333,
+          "relative_frobenius_error": 0.1987636690427314
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/nonlin_attention/out_proj/MatMul_quant",
+      "shape": [
+        192,
+        256
+      ],
+      "numeric_rank": 192,
+      "choices": [
+        {
+          "rank": 96,
+          "params_ratio": 0.875,
+          "relative_frobenius_error": 0.2955360409211769
+        },
+        {
+          "rank": 144,
+          "params_ratio": 1.3125,
+          "relative_frobenius_error": 0.12296217994860106
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/conv_module1/in_proj/MatMul_quant",
+      "shape": [
+        256,
+        512
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.75,
+          "relative_frobenius_error": 0.3328381236177505
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.125,
+          "relative_frobenius_error": 0.16440445682564758
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/conv_module1/out_proj/MatMul_quant",
+      "shape": [
+        256,
+        256
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.23488923731842035
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.5,
+          "relative_frobenius_error": 0.07450895274365062
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/feed_forward2/in_proj/MatMul_quant",
+      "shape": [
+        256,
+        768
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.6666666666666666,
+          "relative_frobenius_error": 0.41154859192771204
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.22079984021027887
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/feed_forward2/out_proj/MatMul_quant",
+      "shape": [
+        768,
+        256
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.6666666666666666,
+          "relative_frobenius_error": 0.40008324133458173
+        },
+        {
+          "rank": 192,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.21490720172364014
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/feed_forward3/in_proj/MatMul_quant",
+      "shape": [
+        256,
+        960
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.6333333333333333,
+          "relative_frobenius_error": 0.42005059923417004
+        },
+        {
+          "rank": 192,
+          "params_ratio": 0.95,
+          "relative_frobenius_error": 0.23037201109382358
+        }
+      ]
+    },
+    {
+      "name": "/encoder/1/encoder/0/feed_forward3/out_proj/MatMul_quant",
+      "shape": [
+        960,
+        256
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 128,
+          "params_ratio": 0.6333333333333333,
+          "relative_frobenius_error": 0.41951243032528784
+        },
+        {
+          "rank": 192,
+          "params_ratio": 0.95,
+          "relative_frobenius_error": 0.22904801294201882
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/self_attn_weights/in_proj/MatMul_quant",
+      "shape": [
+        384,
+        272
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 136,
+          "params_ratio": 0.8541666666666666,
+          "relative_frobenius_error": 0.11394089478218386
+        },
+        {
+          "rank": 204,
+          "params_ratio": 1.28125,
+          "relative_frobenius_error": 0.02322512635241304
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/feed_forward1/in_proj/MatMul_quant",
+      "shape": [
+        384,
+        768
+      ],
+      "numeric_rank": 256,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.75,
+          "relative_frobenius_error": 0.1991465837917191
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.125,
+          "relative_frobenius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/feed_forward1/out_proj/MatMul_quant",
+      "shape": [
+        768,
+        384
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.75,
+          "relative_frobenius_error": 0.3388889824456311
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.125,
+          "relative_frobenius_error": 0.16568424633719575
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/nonlin_attention/in_proj/MatMul_quant",
+      "shape": [
+        384,
+        864
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.7222222222222222,
+          "relative_frobenius_error": 0.28700239098542474
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.0833333333333333,
+          "relative_frobenius_error": 0.14382388961846634
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/nonlin_attention/out_proj/MatMul_quant",
+      "shape": [
+        288,
+        384
+      ],
+      "numeric_rank": 288,
+      "choices": [
+        {
+          "rank": 144,
+          "params_ratio": 0.875,
+          "relative_frobenius_error": 0.3011703323474151
+        },
+        {
+          "rank": 216,
+          "params_ratio": 1.3125,
+          "relative_frobenius_error": 0.12869954050145088
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/conv_module1/out_proj/MatMul_quant",
+      "shape": [
+        384,
+        384
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.22622165751741885
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.5,
+          "relative_frobenius_error": 0.07385990881375656
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/feed_forward2/in_proj/MatMul_quant",
+      "shape": [
+        384,
+        1024
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.6875,
+          "relative_frobenius_error": 0.35574654562945035
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.03125,
+          "relative_frobenius_error": 0.17982113028283167
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/feed_forward2/out_proj/MatMul_quant",
+      "shape": [
+        1024,
+        384
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.6875,
+          "relative_frobenius_error": 0.38993510911400814
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.03125,
+          "relative_frobenius_error": 0.20421864622599228
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/feed_forward3/in_proj/MatMul_quant",
+      "shape": [
+        384,
+        1280
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.65,
+          "relative_frobenius_error": 0.405710656319473
+        },
+        {
+          "rank": 288,
+          "params_ratio": 0.975,
+          "relative_frobenius_error": 0.213877326174428
+        }
+      ]
+    },
+    {
+      "name": "/encoder/2/encoder/0/feed_forward3/out_proj/MatMul_quant",
+      "shape": [
+        1280,
+        384
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.65,
+          "relative_frobenius_error": 0.42965773326944007
+        },
+        {
+          "rank": 288,
+          "params_ratio": 0.975,
+          "relative_frobenius_error": 0.23721817087263267
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/self_attn_weights/in_proj/MatMul_quant",
+      "shape": [
+        512,
+        544
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.9705882352941176,
+          "relative_frobenius_error": 0.09534892945675633
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.4558823529411764,
+          "relative_frobenius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/feed_forward1/in_proj/MatMul_quant",
+      "shape": [
+        512,
+        1152
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.7222222222222222,
+          "relative_frobenius_error": 0.2466264294850776
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.0833333333333333,
+          "relative_frobenius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/feed_forward1/out_proj/MatMul_quant",
+      "shape": [
+        1152,
+        512
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.7222222222222222,
+          "relative_frobenius_error": 0.3903674245491634
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.0833333333333333,
+          "relative_frobenius_error": 0.1971637695369514
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/nonlin_attention/out_proj/MatMul_quant",
+      "shape": [
+        384,
+        512
+      ],
+      "numeric_rank": 384,
+      "choices": [
+        {
+          "rank": 192,
+          "params_ratio": 0.875,
+          "relative_frobenius_error": 0.34266524878247956
+        },
+        {
+          "rank": 288,
+          "params_ratio": 1.3125,
+          "relative_frobenius_error": 0.15090096764414238
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/conv_module1/in_proj/MatMul_quant",
+      "shape": [
+        512,
+        1024
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.75,
+          "relative_frobenius_error": 0.34976844328997453
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.125,
+          "relative_frobenius_error": 0.1713669490151949
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/conv_module1/out_proj/MatMul_quant",
+      "shape": [
+        512,
+        512
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.2753457142115579
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.5,
+          "relative_frobenius_error": 0.09154871569087929
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/feed_forward2/in_proj/MatMul_quant",
+      "shape": [
+        512,
+        1536
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.6666666666666666,
+          "relative_frobenius_error": 0.40278383806018364
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.21222482166477147
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/feed_forward2/out_proj/MatMul_quant",
+      "shape": [
+        1536,
+        512
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.6666666666666666,
+          "relative_frobenius_error": 0.4386834207455335
+        },
+        {
+          "rank": 384,
+          "params_ratio": 1.0,
+          "relative_frobenius_error": 0.23971060670405478
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/feed_forward3/in_proj/MatMul_quant",
+      "shape": [
+        512,
+        1920
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.6333333333333333,
+          "relative_frobenius_error": 0.4526764864358241
+        },
+        {
+          "rank": 384,
+          "params_ratio": 0.95,
+          "relative_frobenius_error": 0.24880275043052238
+        }
+      ]
+    },
+    {
+      "name": "/encoder/3/encoder/0/feed_forward3/out_proj/MatMul_quant",
+      "shape": [
+        1920,
+        512
+      ],
+      "numeric_rank": 512,
+      "choices": [
+        {
+          "rank": 256,
+          "params_ratio": 0.6333333333333333,
+          "relative_frobenius_error": 0.4548977648683694
+        },
+        {
+          "rank": 384,
+          "params_ratio": 0.95,
+          "relative_frobenius_error": 0.2605115360208948
+        }
+      ]
+    }
+  ],
+  "paired_joint": {
+    "audio_seconds": 83.816,
+    "clips": 18,
+    "threads": 2,
+    "cpus": [
+      0,
+      1
+    ],
+    "records": [
+      {
+        "pair": 0,
+        "model": "baseline",
+        "wall_seconds": 12.622823917000005,
+        "cpu_seconds": 25.127993953,
+        "deterministic": true
+      },
+      {
+        "pair": 0,
+        "model": "candidate",
+        "wall_seconds": 9.787113055999953,
+        "cpu_seconds": 19.540550420000002,
+        "deterministic": true
+      },
+      {
+        "pair": 1,
+        "model": "candidate",
+        "wall_seconds": 11.551341259000083,
+        "cpu_seconds": 23.060488030000002,
+        "deterministic": true
+      },
+      {
+        "pair": 1,
+        "model": "baseline",
+        "wall_seconds": 20.496032502000162,
+        "cpu_seconds": 40.820432158,
+        "deterministic": true
+      },
+      {
+        "pair": 2,
+        "model": "baseline",
+        "wall_seconds": 16.857966497000007,
+        "cpu_seconds": 33.665449304000006,
+        "deterministic": true
+      },
+      {
+        "pair": 2,
+        "model": "candidate",
+        "wall_seconds": 19.725484385000073,
+        "cpu_seconds": 39.39963046700001,
+        "deterministic": true
+      },
+      {
+        "pair": 3,
+        "model": "candidate",
+        "wall_seconds": 12.17105514900004,
+        "cpu_seconds": 24.271203110000016,
+        "deterministic": true
+      },
+      {
+        "pair": 3,
+        "model": "baseline",
+        "wall_seconds": 18.153177648999872,
+        "cpu_seconds": 36.27963235200002,
+        "deterministic": true
+      },
+      {
+        "pair": 4,
+        "model": "baseline",
+        "wall_seconds": 12.59817869199992,
+        "cpu_seconds": 25.165797234000024,
+        "deterministic": true
+      },
+      {
+        "pair": 4,
+        "model": "candidate",
+        "wall_seconds": 12.99911970900007,
+        "cpu_seconds": 25.964763998999956,
+        "deterministic": true
+      },
+      {
+        "pair": 5,
+        "model": "candidate",
+        "wall_seconds": 10.695484793999867,
+        "cpu_seconds": 21.357809169999996,
+        "deterministic": true
+      },
+      {
+        "pair": 5,
+        "model": "baseline",
+        "wall_seconds": 11.463366527999824,
+        "cpu_seconds": 22.900914823999983,
+        "deterministic": true
+      }
+    ],
+    "exact_agreement": 18,
+    "median": {
+      "baseline": {
+        "wall_seconds": 14.740395207000006,
+        "cpu_seconds": 29.415623269000015
+      },
+      "candidate": {
+        "wall_seconds": 11.861198204000061,
+        "cpu_seconds": 23.66584557000001
+      }
+    },
+    "bytes": {
+      "baseline": 73218466,
+      "candidate": 73213447
+    }
+  },
+  "final_guarded_encoder_sha256": "a68b5cacd3ba8a4c38c46c8816cf7703e4bfdc574aef1a882bc71e16543caae9"
+}
