@@ -1,0 +1,8 @@
+# Local research models and audio must not be committed.
+*.onnx
+*.onnx.data
+*.pt
+*.safetensors
+*.wav
+*.flac
+__pycache__/
