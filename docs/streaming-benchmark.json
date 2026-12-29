@@ -1,0 +1,20 @@
+{
+  "browser": "158.0.8127.0",
+  "load": "5.71 s",
+  "first": "968 ms",
+  "finalMatchesExpected": true,
+  "decode": "1201 ms",
+  "micFirst": "913 ms",
+  "reset": true,
+  "mobileNoOverflow": true,
+  "errors": [],
+  "model": "g-group-ai-lab/gipformer1.5-68M-rnnt-streaming",
+  "revision": "47cc0a000218901e012ac84fa7d176e2b5916e8a",
+  "audioSeconds": 5.08,
+  "testKind": "local static HTTP, headless Chromium, public WAV simulated realtime and fake microphone from public WAV; no physical microphone",
+  "partialWhileStreaming": true,
+  "partialWhileFakeMicrophoneLive": true,
+  "fakeMicFinalNonempty": true,
+  "offlineLifecycleTest": "mock stale callbacks pass; real Chromium normal fake mic stop, Stop+Reset and ordinary Back pass; bfcache not reproduced",
+  "limitations": "not measured medical accuracy, physical microphone, remote download or mobile device for streaming; single clip timing, not representative benchmark"
+}
