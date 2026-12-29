@@ -1,5 +1,18 @@
 # Gipformer - Efficient Vietnamese Speech Recognition
 
+## Gipformer Medical V4 — WebAssembly (research)
+
+Prototype nhận dạng tiếng Việt chạy ngay trên CPU trình duyệt, bằng Sherpa-ONNX WASM 2.0.4 và Web Worker. Không cần Python server, GPU hoặc API STT.
+
+- [Docs tiếng Việt](docs/index.html) · [Browser playground](docs/playground.html) · [Benchmark JSON](docs/benchmark.json)
+- [V4 Math Research source archive](experiments/Gipformer-Medical-V4-Math-Research.zip)
+- Chạy local: `python -m http.server 8080 --directory docs`, rồi mở `http://localhost:8080/`. Nạp 4 file INT8 gốc hoặc V4 exact; ghi âm/chọn WAV.
+- Chromium headless 158: clip công khai 5,08 s → 1.090 ms inference, RTF 0,215; reset pass. Node WASM: bản gốc/V4 khớp 18/18 transcript; so với native khớp 17/18. Chưa chứng minh WASM nhanh hơn native, không phải WER lâm sàng.
+- Runtime Apache-2.0, model CC BY-NC 4.0. Không đưa dữ liệu bệnh nhân lên demo công khai; kiểm tra bản nháp và giấy phép trước triển khai nội bộ. Record/stop, chưa hỗ trợ streaming.
+
+GitHub Pages: host `/docs` từ nhánh `research/symbolic-optimization`. Tải model riêng, không lưu trọng số trong repo.
+
+
 [![Demo](https://img.shields.io/badge/Demo-gipformer--demo-yellow?logo=huggingface)](https://huggingface.co/spaces/g-group-ai-lab/gipformer-demo)
 [![Model](https://img.shields.io/badge/Model-gipformer1.5--68M--rnnt-blue?logo=huggingface)](https://huggingface.co/g-group-ai-lab/gipformer1.5-68M-rnnt)
 [![Model](https://img.shields.io/badge/Model-gipformer1.5--68M--rnnt--streaming-blue?logo=huggingface)](https://huggingface.co/g-group-ai-lab/gipformer1.5-68M-rnnt-streaming)
