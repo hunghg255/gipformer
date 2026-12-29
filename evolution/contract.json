@@ -1,0 +1,18 @@
+{
+ "schema":1,"cycle":"streaming-evolver-2026-12-29",
+ "fork_commit":"1d20c4b21275fd46c6ddd617af8418fe366cf7c4",
+ "upstream_model":"g-group-ai-lab/gipformer1.5-68M-rnnt-streaming@47cc0a000218901e012ac84fa7d176e2b5916e8a",
+ "upstream_encoder_sha256":"77f296c1b90146325aa00184898945d67d6482c16d58ceca8f63b9df706607e9",
+ "dataset":"leduckhai/VietMed@3cec171fa8653db0549783a47268f8680014df84",
+ "dataset_sha256":{"dev":"ddbce77039a150053a3a6dbe7c92c8f07a7924537a4681a1a1788aa2f917b18b","test":"275b205059e1e4e0ef88eb7bae3cf14287de456752e74a57e0c10476725b4a22"},
+ "license":{"model":"CC-BY-NC-4.0","dataset_card":"MIT"},
+ "split":{"search":"dev deterministic first five source groups; 8 clips per source","fresh":"other dev source groups; 8 clips per source","sealed":"test source groups distinct from dev, five new clips per source excluding historical test130 selection","overlap_excluded":"VietMed_019","duration_s":[0.7,20],"salt":"evolver-split-v1 and evolver-clip-v1"},
+ "runtime":{"cpu":"Intel Xeon Platinum 8573C","affinity":0,"threads":1,"chunk_ms":100,"warmup":"one clip same stage","runtime":"sherpa-onnx 2.0.4 CPU","onnxruntime_python":"1.32.0","endpoint":true,"tail_s":1,"mode":"streaming"},
+ "budget":{"max_candidates":8,"max_generations":3,"max_wall_minutes":45,"stop_no_gain_generations":2},
+ "metrics":{"wer_pp":{"direction":"min","max_regression":0,"min_improvement":0.1},"cer_pp":{"direction":"min","max_regression":0,"min_improvement":0.1},"decode_seconds":{"direction":"min","max_regression":0,"min_improvement":0.5},"p95_ms":{"direction":"min","max_regression":0,"min_improvement":10},"peak_rss_kib":{"direction":"min","max_regression":0,"min_improvement":1024},"load_seconds":{"direction":"min","max_regression":0,"min_improvement":0.1}},
+ "required_checks":["bit_exact_recurrent_outputs","raw_final_parity","raw_partial_parity","same_streaming_settings","no_errors","critical_no_new_errors_on_tested_transcripts"],
+ "stages":["search","fresh","sealed"],
+ "measurement":"5 paired alternating AB/BA sweeps per confirmation stage, 95% one-sided paired bootstrap upper bound; quality exact observed parity or separate quality uncertainty; false/no claim if any metric uncertain",
+ "promotion":"only candidate with all gates passed, no default model change or clinical deployment. No strong sealed isolation available in shared execution context; if no trusted independent seal, label exploratory; no promotion on unconfirmed browser performance",
+ "candidate_scope":"model graph pure transformations only; evaluator and benchmark unchanged; no modifying model license, no publishing weights"
+}
