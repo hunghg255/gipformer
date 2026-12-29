@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "cycle": "streaming-v6-2026-12-29",
+  "fork_commit": "1feda7854ac4ecb9b52a94be63bb17baa1cb6d7d",
+  "upstream_encoder_sha256": "77f296c1b90146325aa00184898945d67d6482c16d58ceca8f63b9df706607e9",
+  "v5_encoder_sha256": "738c34bae4c55ed115db63b4f5324b2d43f4b9baddf62eda5f567cf2f661904d",
+  "source": "g-group-ai-lab/gipformer1.5-68M-rnnt-streaming@47cc0a000218901e012ac84fa7d176e2b5916e8a CC BY-NC 4.0",
+  "dataset": "leduckhai/VietMed@3cec171fa8653db0549783a47268f8680014df84 MIT dataset card; unknown model training overlap; no PHI",
+  "splits": {
+    "search": "24 new clips from four dev source groups",
+    "fresh": "30 new clips from five train source groups; research-only, not E2E holdout",
+    "sealed": "up to 52 new clips across 13 distinct test recording groups, excluding prior V4 and V5 evaluated IDs; new clips but prior groups, not externally escrowed",
+    "disjointness": "source groups distinct within this cycle, excluding VietMed_019; no independent permissions boundary; exploratory only"
+  },
+  "runtime": "AMD EPYC 9V74 CPU affinity 0, Sherpa-ONNX 2.0.4, ORT Python 1.32.0, one thread, 8k source 100ms PCM to 16k recognizer, endpoint enabled, 1s tail, same warmup, exact streaming parity",
+  "budget": {
+    "max_candidates": 8,
+    "max_generations": 3,
+    "wall_minutes": 45,
+    "stop_no_gain_generations": 2
+  },
+  "metrics": {
+    "wer_pp": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 0.1
+    },
+    "cer_pp": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 0.1
+    },
+    "decode_seconds": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 0.3
+    },
+    "cpu_seconds": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 0.3
+    },
+    "load_seconds": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 0.1
+    },
+    "peak_rss_kib": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 1024
+    },
+    "p95_ms": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 10
+    },
+    "p99_ms": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 10
+    },
+    "chunk_p95_ms": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 1
+    },
+    "chunk_p99_ms": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 1
+    },
+    "tail_p95_ms": {
+      "direction": "min",
+      "max_regression": 0,
+      "min_improvement": 1
+    }
+  },
+  "continuity_metrics": {
+    "decode_seconds": {
+      "direction": "min",
+      "max_regression": 0
+    },
+    "chunk_p95_ms": {
+      "direction": "min",
+      "max_regression": 0
+    },
+    "chunk_p99_ms": {
+      "direction": "min",
+      "max_regression": 0
+    },
+    "tail_ms": {
+      "direction": "min",
+      "max_regression": 0
+    }
+  },
+  "required_checks": [
+    "bit_exact_recurrent_outputs_batch_1_and_2",
+    "raw_final_partial_endpoint_parity",
+    "same_runtime",
+    "no_errors",
+    "no_new_transcript_errors_on_measured_audio",
+    "continuous_final_parity"
+  ],
+  "stages": [
+    "search",
+    "fresh",
+    "sealed"
+  ],
+  "acceptance": "Both upstream and V5 in all stages; every mean oriented delta and paired one-sided 95% bootstrap upper delta <= 0, >=6 balanced triads; significant same improvement metric against V5 across stages. Screen two triads only for candidate pruning. All quality exact observed, not proof of clinical safety. Final continuity gate additionally no latency regression, parity of endpoints including tail. No candidate modifications to evaluator, data or thresholds. If any metric inconclusive do not promote. No browser promotion. Only PR for checked improvement; prior champion unchanged otherwise.",
+  "allowed_mutations": "standard ONNX graph rewrites, no precision/training change; optional single-stream static specialization characterized separately, no loss of batch support for promoted model.",
+  "frozen_hashes": {
+    "prepare.py": "003b181bc976369c5228453e94b70990bf90b7ef9f7df867816b18cc2e191c9c",
+    "measure.py": "c63361c7819ee63eb5fac670e4012d4197dc8b40a8dcc2217089d3938caffe00",
+    "compare.py": "7332ea35e3a9dfc727bc8655ef2906005a473e954655ffb4055d84754c589a94"
+  }
+}
