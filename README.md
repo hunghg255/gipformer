@@ -6,10 +6,11 @@ Prototype nhận dạng tiếng Việt chạy ngay trên CPU trình duyệt, b�
 
 - [Docs tiếng Việt](https://hunghg255.github.io/gipformer/) · [Live Streaming Playground](https://hunghg255.github.io/gipformer/playground.html) · [Offline/V4 exact](https://hunghg255.github.io/gipformer/offline.html) · [Benchmark JSON](docs/benchmark.json)
 - Streaming browser smoke (local Chromium headless): clip công khai 5,08 s, chữ đầu tiên 968 ms, tổng decode 1.201 ms; micro giả xuất hiện chữ trước Stop (913 ms). [Streaming benchmark](docs/streaming-benchmark.json). Chưa kiểm thử micro vật lý hoặc WER lâm sàng.
+- [Streaming V4 benchmark / reproduction](experiments/streaming-v4/README.md) · [Streaming V4 JSON](docs/streaming-v4-benchmark.json): 130 VietMed clips (813 s), 570/2.996 WER units = 19,025% for original, coalesced and graph-dedup; final + partial digests identical. Native demo 3 interleaved sweeps: graph-dedup 6,66 → 6,07 s, peak RSS 173,6 → 165,7 MiB. Longer medical single sweep slower; research candidate local-only. WASM original model with MEMFS release: post-load Node RSS 316,0 → median 257,2 MiB; browser smoke confirmed same PCM workflow. No browser RSS or universal speed claim.
 - [V4 Math Research source archive](experiments/Gipformer-Medical-V4-Math-Research.zip)
 - Chạy local: `python -m http.server 8080 --directory docs`, rồi mở `http://localhost:8080/`. Chọn Live streaming (model streaming riêng, PCM 100 ms, partial text khi đang nói) hoặc Offline/V4 exact để ghi âm/chọn WAV.
 - Chromium headless 158: clip công khai 5,08 s → 1.090 ms inference, RTF 0,215; reset pass. Node WASM: bản gốc/V4 khớp 18/18 transcript; so với native khớp 17/18. Chưa chứng minh WASM nhanh hơn native, không phải WER lâm sàng.
-- Runtime Apache-2.0, model CC BY-NC 4.0. Không đưa dữ liệu bệnh nhân lên demo công khai; kiểm tra bản nháp và giấy phép trước triển khai nội bộ. Live streaming dùng model causal riêng của Gipformer 1.5; V4 exact chỉ dùng offline. Thử nghiệm nghiên cứu, chưa kiểm định y khoa.
+- Runtime Apache-2.0, model CC BY-NC 4.0. Không đưa dữ liệu bệnh nhân lên demo công khai; kiểm tra bản nháp và giấy phép trước triển khai nội bộ. Live streaming dùng model causal riêng của Gipformer 1.5; bản Streaming V4 exact/coalesced+dedup chỉ là lựa chọn local thử nghiệm, bản gốc vẫn mặc định. Thử nghiệm nghiên cứu, chưa kiểm định y khoa.
 
 GitHub Pages: host `/docs` từ nhánh `main`. Tải model riêng, không lưu trọng số trong repo.
 
@@ -211,3 +212,4 @@ This repository is licensed under the [CC BY-NC 4.0](https://creativecommons.org
 - [k2](https://github.com/k2-fsa/k2)
 - [icefall](https://github.com/k2-fsa/icefall)
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
+
