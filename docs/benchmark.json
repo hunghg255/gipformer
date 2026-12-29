@@ -1,0 +1,48 @@
+{
+  "scope": "18 upstream public WAV demos, one sweep; 1 CPU thread, cloud x86_64 Xeon Platinum 8573C; no clinical data",
+  "benchmarks": {
+    "native-model": {
+      "seconds": 2.60073220699951,
+      "audio": 83.81600000000002,
+      "matches_native_original": 18,
+      "rtf": 0.031029066132952053
+    },
+    "native-model-exact": {
+      "seconds": 2.5773096540008282,
+      "audio": 83.81600000000002,
+      "matches_native_original": 18,
+      "rtf": 0.03074961408323981
+    },
+    "wasm-model": {
+      "seconds": 8.828335139,
+      "audio": 83.81600000000002,
+      "loadMs": 3343.499209,
+      "heapBytes": 536870912,
+      "matches_native_original": 17,
+      "rtf": 0.10532995059415862
+    },
+    "wasm-model-exact": {
+      "seconds": 9.093629412,
+      "audio": 83.81600000000002,
+      "loadMs": 3202.624016,
+      "heapBytes": 536870912,
+      "matches_native_original": 17,
+      "rtf": 0.10849514904075593
+    }
+  },
+  "wasm_original_vs_exact_matches": 18,
+  "browser": {
+    "browser": "158.0.8127.0",
+    "model": "V4 exact coalesced INT8",
+    "load": "4.75 s",
+    "inference": "1090 ms",
+    "rtf": "0.215",
+    "heap": "512 MiB",
+    "match": true,
+    "errors": [],
+    "mobileNoOverflow": true,
+    "reset": true
+  },
+  "browser_network_test": "only GET localhost static assets and blob preview, no audio or text upload",
+  "limitations": "single sweep; heap capacity not RSS; remote model download, physical microphone, mobile devices and clinical accuracy not verified"
+}
