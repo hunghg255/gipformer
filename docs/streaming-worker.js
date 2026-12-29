@@ -3,6 +3,10 @@
 importScripts('./sherpa-onnx-wasm-web.js','./sherpa-onnx-asr.js');
 const REV='47cc0a000218901e012ac84fa7d176e2b5916e8a';
 const BASE='https://huggingface.co/g-group-ai-lab/gipformer1.5-68M-rnnt-streaming/resolve/'+REV+'/';
+const EXPERIMENTAL_ENCODERS={
+ '9022ce2387419989701ca77d1a490f273584cdc859a4c36a47b449008d71751a':{size:70099319,variant:'Streaming V4 exact coalesced (research)'},
+ 'bbab1de77333259636ef61b9eb98859a225e2cb878e910308004c66525fd76a8':{size:69614880,variant:'Streaming V4 exact + graph dedup (research)'},
+};
 const MANIFEST={
  'encoder.int8.onnx':[70102144,'77f296c1b90146325aa00184898945d67d6482c16d58ceca8f63b9df706607e9'],
  'decoder.int8.onnx':[1308690,'6721f611ac4f95e4420ae274725db5fdf3cac875976fbabc46af3d646a79067e'],
@@ -15,13 +19,15 @@ async function load(m){
  if(loading||r)throw Error('Reset trước khi nạp model khác.');loading=true;
  const start=performance.now();try{
  const local=new Map();if(m.source==='local'){for(const f of m.files||[]){if(Object.hasOwn(MANIFEST,f.name)){if(local.has(f.name))throw Error('Trùng '+f.name);local.set(f.name,f);}}if(local.size!==4)throw Error('Chọn đủ 4 file từ model STREAMING (khác model offline).');}else if(m.source!=='remote')throw Error('Nguồn model không hợp lệ.');
- M=await SherpaOnnx({locateFile:f=>new URL(f,self.location.href).href,print:()=>{},printErr:()=>{}});M.FS.mkdir('/model');let total=0;
- for(const [n,[size,sha]] of Object.entries(MANIFEST)){send('progress',{percent:Math.floor(total/72470098*90),stage:'Đọc '+n});let b;if(m.source==='local'){if(local.get(n).size!==size)throw Error('Sai kích thước model streaming: '+n);b=await local.get(n).arrayBuffer();}else{const response=await fetch(BASE+n,{credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok)throw Error('Không tải được '+n+' (HTTP '+response.status+'). Chọn file local.');b=await response.arrayBuffer();}
- const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');if(b.byteLength!==size||hash!==sha)throw Error('SHA-256 không khớp: '+n+'. Chọn đúng model streaming.');M.FS.writeFile('/model/'+n,new Uint8Array(b));total+=size;
+ M=await SherpaOnnx({locateFile:f=>new URL(f,self.location.href).href,print:()=>{},printErr:()=>{}});M.FS.mkdir('/model');let total=0,variant='Gipformer 1.5 Streaming INT8 gốc';
+ for(const [n,[size,sha]] of Object.entries(MANIFEST)){send('progress',{percent:Math.floor(total/72470098*90),stage:'Đọc '+n});let b;if(m.source==='local'){if(local.get(n).size!==size&&!(n==='encoder.int8.onnx'&&Object.values(EXPERIMENTAL_ENCODERS).some(v=>v.size===local.get(n).size)))throw Error('Sai kích thước model streaming: '+n);b=await local.get(n).arrayBuffer();}else{const response=await fetch(BASE+n,{credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok)throw Error('Không tải được '+n+' (HTTP '+response.status+'). Chọn file local.');b=await response.arrayBuffer();}
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');if(b.byteLength!==size||hash!==sha){const alt=m.source==='local'&&n==='encoder.int8.onnx'&&EXPERIMENTAL_ENCODERS[hash];if(!alt||alt.size!==b.byteLength)throw Error('SHA-256 không khớp: '+n+'. Chọn model gốc hoặc đúng bản streaming V4 đã nghiệm thu.');variant=alt.variant;}M.FS.writeFile('/model/'+n,new Uint8Array(b));total+=size;
  }
  send('progress',{percent:94,stage:'Tạo online recognizer'});
  r=createOnlineRecognizer(M,{featConfig:{sampleRate:16000,featureDim:80},modelConfig:{transducer:{encoder:'/model/encoder.int8.onnx',decoder:'/model/decoder.int8.onnx',joiner:'/model/joiner.int8.onnx'},tokens:'/model/tokens.txt',numThreads:1,provider:'cpu',debug:0},decodingMethod:'greedy_search',enableEndpoint:1,rule1MinTrailingSilence:2.4,rule2MinTrailingSilence:1.2,rule3MinUtteranceLength:20});
- send('ready',{loadMs:performance.now()-start,heapBytes:M.HEAPU8.buffer.byteLength,modelBytes:total});
+ // ONNX sessions and tokenizer are initialized. Release the separate MEMFS copies; no forced GC or RSS claim.
+ let releasedBytes=0;for(const n of Object.keys(MANIFEST)){try{const size=M.FS.stat('/model/'+n).size;M.FS.unlink('/model/'+n);releasedBytes+=size;}catch{}}
+ send('ready',{loadMs:performance.now()-start,heapBytes:M.HEAPU8.buffer.byteLength,modelBytes:total,variant,releasedBytes});
  }finally{loading=false;}
 }
 function requireSession(m){if(!active||active.id!==m.session)throw Error('Phiên streaming không hợp lệ.');return active;}
