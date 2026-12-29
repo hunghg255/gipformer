@@ -1,0 +1,62 @@
+{
+  "official": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 10435,
+    "initializer_count": 1425,
+    "encoder_package_bytes": 70102144
+  },
+  "v5": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4233,
+    "initializer_count": 1504,
+    "encoder_package_bytes": 67587451
+  },
+  "h": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4185,
+    "initializer_count": 1472,
+    "encoder_package_bytes": 67640378
+  },
+  "i": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4169,
+    "initializer_count": 1456,
+    "encoder_package_bytes": 67634184
+  },
+  "j": {
+    "inputs_and_outputs_identical_to_v5": false,
+    "op_count": 4137,
+    "initializer_count": 1469,
+    "encoder_package_bytes": 67814438
+  },
+  "k": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4147,
+    "initializer_count": 1435,
+    "encoder_package_bytes": 67574785
+  },
+  "l": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4229,
+    "initializer_count": 1162,
+    "encoder_package_bytes": 67571872
+  },
+  "m": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4233,
+    "initializer_count": 1504,
+    "encoder_package_bytes": 67635379
+  },
+  "n": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4200,
+    "initializer_count": 1504,
+    "encoder_package_bytes": 67584683
+  },
+  "o": {
+    "inputs_and_outputs_identical_to_v5": true,
+    "op_count": 4199,
+    "initializer_count": 1520,
+    "encoder_package_bytes": 67581349
+  }
+}

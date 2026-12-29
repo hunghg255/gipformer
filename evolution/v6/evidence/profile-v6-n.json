@@ -1,0 +1,226 @@
+{
+  "optimized_nodes": 2858,
+  "node_histogram": {
+    "Shape": 33,
+    "Gather": 33,
+    "Unsqueeze": 38,
+    "Concat": 149,
+    "Conv": 70,
+    "ReorderOutput": 5,
+    "Mul": 259,
+    "Sub": 310,
+    "Max": 4,
+    "Abs": 4,
+    "Neg": 4,
+    "Exp": 84,
+    "Add": 307,
+    "Log": 84,
+    "ReorderInput": 3,
+    "Slice": 312,
+    "Transpose": 211,
+    "Reshape": 208,
+    "DynamicQuantizeMatMul": 242,
+    "Pow": 34,
+    "ReduceMean": 17,
+    "DynamicQuantizeLinear": 16,
+    "MatMulIntegerToFloat": 32,
+    "Equal": 84,
+    "Where": 132,
+    "Split": 4,
+    "ConstantOfShape": 3,
+    "LessOrEqual": 1,
+    "MatMul": 80,
+    "Tile": 4,
+    "GatherElements": 16,
+    "Softmax": 16,
+    "Tanh": 16,
+    "Sigmoid": 32,
+    "ReduceSum": 6,
+    "Expand": 5
+  },
+  "synthetic_chunks": 21,
+  "total_profiled_kernel_us": 1970273,
+  "ops": [
+    {
+      "op": "DynamicQuantizeMatMul",
+      "total_us": 516136,
+      "calls": 5082
+    },
+    {
+      "op": "Conv",
+      "total_us": 301779,
+      "calls": 1470
+    },
+    {
+      "op": "Slice",
+      "total_us": 141440,
+      "calls": 6552
+    },
+    {
+      "op": "Add",
+      "total_us": 139971,
+      "calls": 6447
+    },
+    {
+      "op": "Where",
+      "total_us": 127460,
+      "calls": 2772
+    },
+    {
+      "op": "MatMulIntegerToFloat",
+      "total_us": 101617,
+      "calls": 672
+    },
+    {
+      "op": "Sub",
+      "total_us": 88309,
+      "calls": 6510
+    },
+    {
+      "op": "MatMul",
+      "total_us": 80219,
+      "calls": 1680
+    },
+    {
+      "op": "Mul",
+      "total_us": 79993,
+      "calls": 5439
+    },
+    {
+      "op": "Log",
+      "total_us": 78076,
+      "calls": 1764
+    },
+    {
+      "op": "Concat",
+      "total_us": 64796,
+      "calls": 3129
+    },
+    {
+      "op": "Transpose",
+      "total_us": 58193,
+      "calls": 4431
+    },
+    {
+      "op": "Reshape",
+      "total_us": 58074,
+      "calls": 4368
+    },
+    {
+      "op": "Equal",
+      "total_us": 20712,
+      "calls": 1764
+    },
+    {
+      "op": "Exp",
+      "total_us": 20063,
+      "calls": 1764
+    },
+    {
+      "op": "Pow",
+      "total_us": 10281,
+      "calls": 714
+    },
+    {
+      "op": "Unsqueeze",
+      "total_us": 9397,
+      "calls": 798
+    },
+    {
+      "op": "Sigmoid",
+      "total_us": 7690,
+      "calls": 672
+    },
+    {
+      "op": "GatherElements",
+      "total_us": 6504,
+      "calls": 336
+    },
+    {
+      "op": "ReorderOutput",
+      "total_us": 6365,
+      "calls": 105
+    },
+    {
+      "op": "ReduceMean",
+      "total_us": 6234,
+      "calls": 357
+    },
+    {
+      "op": "Softmax",
+      "total_us": 6187,
+      "calls": 336
+    },
+    {
+      "op": "Shape",
+      "total_us": 6090,
+      "calls": 693
+    },
+    {
+      "op": "ReorderInput",
+      "total_us": 5049,
+      "calls": 63
+    },
+    {
+      "op": "Tanh",
+      "total_us": 4998,
+      "calls": 336
+    },
+    {
+      "op": "Max",
+      "total_us": 4186,
+      "calls": 84
+    },
+    {
+      "op": "Abs",
+      "total_us": 3655,
+      "calls": 84
+    },
+    {
+      "op": "DynamicQuantizeLinear",
+      "total_us": 3446,
+      "calls": 336
+    },
+    {
+      "op": "Gather",
+      "total_us": 3226,
+      "calls": 693
+    },
+    {
+      "op": "Neg",
+      "total_us": 2342,
+      "calls": 84
+    },
+    {
+      "op": "ReduceSum",
+      "total_us": 2147,
+      "calls": 126
+    },
+    {
+      "op": "Expand",
+      "total_us": 2057,
+      "calls": 105
+    },
+    {
+      "op": "Split",
+      "total_us": 1930,
+      "calls": 84
+    },
+    {
+      "op": "Tile",
+      "total_us": 1048,
+      "calls": 84
+    },
+    {
+      "op": "ConstantOfShape",
+      "total_us": 371,
+      "calls": 63
+    },
+    {
+      "op": "LessOrEqual",
+      "total_us": 232,
+      "calls": 21
+    }
+  ],
+  "scope": "instrumented synthetic profile, not end-to-end timing gate"
+}

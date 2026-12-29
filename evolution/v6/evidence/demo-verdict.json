@@ -1,0 +1,16 @@
+{
+  "raw_trace_parity": true,
+  "models": [
+    "i",
+    "k",
+    "l",
+    "official",
+    "v5"
+  ],
+  "seconds": 228.784,
+  "endpoint_count": 28,
+  "decode_calls": 358,
+  "partial_changes": 244,
+  "restart_count": 12,
+  "scope": "one public 16k replay each; not a latency acceptance test, physical mic or independent clinical set"
+}

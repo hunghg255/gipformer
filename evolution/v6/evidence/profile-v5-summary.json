@@ -1,0 +1,224 @@
+{
+  "model": "v5",
+  "synthetic_chunks": 21,
+  "total_profiled_kernel_us": 977673,
+  "ops": [
+    {
+      "op": "DynamicQuantizeMatMul",
+      "total_us": 231337,
+      "calls": 5082,
+      "share_percent": 23.66200150766156
+    },
+    {
+      "op": "Conv",
+      "total_us": 199795,
+      "calls": 1470,
+      "share_percent": 20.43576942392804
+    },
+    {
+      "op": "Slice",
+      "total_us": 61136,
+      "calls": 6552,
+      "share_percent": 6.253215543438348
+    },
+    {
+      "op": "Log",
+      "total_us": 53982,
+      "calls": 1764,
+      "share_percent": 5.521478040203626
+    },
+    {
+      "op": "Sub",
+      "total_us": 51695,
+      "calls": 6510,
+      "share_percent": 5.287555245976927
+    },
+    {
+      "op": "Where",
+      "total_us": 48354,
+      "calls": 2772,
+      "share_percent": 4.945825444703904
+    },
+    {
+      "op": "Add",
+      "total_us": 45642,
+      "calls": 6447,
+      "share_percent": 4.668432083119816
+    },
+    {
+      "op": "Transpose",
+      "total_us": 45515,
+      "calls": 4431,
+      "share_percent": 4.655442054756549
+    },
+    {
+      "op": "Mul",
+      "total_us": 43545,
+      "calls": 5439,
+      "share_percent": 4.453943189594066
+    },
+    {
+      "op": "MatMulIntegerToFloat",
+      "total_us": 31706,
+      "calls": 672,
+      "share_percent": 3.2430066085490754
+    },
+    {
+      "op": "Concat",
+      "total_us": 29037,
+      "calls": 3129,
+      "share_percent": 2.9700114455446758
+    },
+    {
+      "op": "Reshape",
+      "total_us": 26201,
+      "calls": 4368,
+      "share_percent": 2.6799349066610207
+    },
+    {
+      "op": "MatMul",
+      "total_us": 21343,
+      "calls": 1680,
+      "share_percent": 2.1830407508440963
+    },
+    {
+      "op": "Exp",
+      "total_us": 14099,
+      "calls": 1764,
+      "share_percent": 1.442097715698398
+    },
+    {
+      "op": "Equal",
+      "total_us": 11244,
+      "calls": 1764,
+      "share_percent": 1.1500777867446477
+    },
+    {
+      "op": "Pow",
+      "total_us": 9472,
+      "calls": 714,
+      "share_percent": 0.968831091786313
+    },
+    {
+      "op": "Unsqueeze",
+      "total_us": 8500,
+      "calls": 798,
+      "share_percent": 0.8694113471477682
+    },
+    {
+      "op": "Expand",
+      "total_us": 6352,
+      "calls": 798,
+      "share_percent": 0.6497059855391322
+    },
+    {
+      "op": "Sigmoid",
+      "total_us": 5048,
+      "calls": 672,
+      "share_percent": 0.5163280565178746
+    },
+    {
+      "op": "Gather",
+      "total_us": 4714,
+      "calls": 693,
+      "share_percent": 0.48216530475936226
+    },
+    {
+      "op": "Softmax",
+      "total_us": 3717,
+      "calls": 336,
+      "share_percent": 0.38018846792332406
+    },
+    {
+      "op": "GatherElements",
+      "total_us": 3576,
+      "calls": 336,
+      "share_percent": 0.3657664679294611
+    },
+    {
+      "op": "ReorderOutput",
+      "total_us": 3222,
+      "calls": 105,
+      "share_percent": 0.329558042412954
+    },
+    {
+      "op": "ReduceMean",
+      "total_us": 2377,
+      "calls": 357,
+      "share_percent": 0.24312832613767588
+    },
+    {
+      "op": "Shape",
+      "total_us": 2303,
+      "calls": 693,
+      "share_percent": 0.23555933323309533
+    },
+    {
+      "op": "Tanh",
+      "total_us": 2238,
+      "calls": 336,
+      "share_percent": 0.22891089351961239
+    },
+    {
+      "op": "DynamicQuantizeLinear",
+      "total_us": 2075,
+      "calls": 336,
+      "share_percent": 0.2122386523919552
+    },
+    {
+      "op": "Max",
+      "total_us": 1991,
+      "calls": 84,
+      "share_percent": 0.20364682260837724
+    },
+    {
+      "op": "ReorderInput",
+      "total_us": 1279,
+      "calls": 63,
+      "share_percent": 0.1308208368237642
+    },
+    {
+      "op": "Tile",
+      "total_us": 1224,
+      "calls": 84,
+      "share_percent": 0.12519523398927862
+    },
+    {
+      "op": "Abs",
+      "total_us": 1217,
+      "calls": 84,
+      "share_percent": 0.12447924817398046
+    },
+    {
+      "op": "ReduceSum",
+      "total_us": 1201,
+      "calls": 126,
+      "share_percent": 0.12284270916758466
+    },
+    {
+      "op": "Neg",
+      "total_us": 1149,
+      "calls": 84,
+      "share_percent": 0.11752395739679831
+    },
+    {
+      "op": "Split",
+      "total_us": 770,
+      "calls": 84,
+      "share_percent": 0.07875843968279783
+    },
+    {
+      "op": "ConstantOfShape",
+      "total_us": 497,
+      "calls": 63,
+      "share_percent": 0.05083499288616951
+    },
+    {
+      "op": "LessOrEqual",
+      "total_us": 120,
+      "calls": 21,
+      "share_percent": 0.012274042547968492
+    }
+  ],
+  "interpretation": "instrumented ORT synthetic profile; not app wall time or production benchmark"
+}

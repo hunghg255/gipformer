@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "machine": "x86_64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "packages": {
+    "numpy": "2.6.0",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.32.0",
+    "sherpa-onnx": "2.0.4",
+    "sherpa-onnx-core": "2.0.4",
+    "pyarrow": "27.0.0",
+    "soundfile": "0.14.0",
+    "sympy": "1.14.0"
+  },
+  "benchmark_cpu_affinity": [
+    0
+  ],
+  "threads": 1
+}
