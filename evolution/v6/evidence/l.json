@@ -1,0 +1,13 @@
+{
+  "before_nodes": 4233,
+  "after_nodes": 4229,
+  "before_initializers": 1504,
+  "after_initializers": 1162,
+  "eliminated": {
+    "initializer": 342,
+    "Concat": 3,
+    "ConstantOfShape": 1
+  },
+  "before_bytes": 67587451,
+  "after_bytes": 67571872
+}

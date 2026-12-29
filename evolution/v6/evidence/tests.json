@@ -1,0 +1,21 @@
+{
+  "v6_unit_tests": 14,
+  "v5_shape_tests": 2,
+  "v4_dedup_tests": 2,
+  "total_passed": 18,
+  "all_passed": true,
+  "state_probe_models": [
+    "official-v5",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o"
+  ],
+  "state_probe_chunks_each": 64,
+  "elements_each": 45207648,
+  "single_stream_j_chunks": 32,
+  "single_stream_j_batch_2_rejected": true
+}
