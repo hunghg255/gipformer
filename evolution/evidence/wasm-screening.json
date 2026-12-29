@@ -1,0 +1,262 @@
+{
+  "baseline_nearby": {
+    "clips": 18,
+    "duration_seconds": 83.81600000000002,
+    "threads": 1,
+    "chunk_ms": 100,
+    "load_seconds": 7.933615186999999,
+    "decode_seconds": 14.742801778000006,
+    "cpu_seconds": 14.718121000000002,
+    "rtf": 0.17589483843180304,
+    "cpu_rtf": 0.1756003746301422,
+    "p50_ms": 778.8270750000011,
+    "p95_ms": 1250.5580519999985,
+    "first_partial_audio_p50_s": 0.8,
+    "first_partial_audio_p95_s": 2.1,
+    "partial_changes": 109,
+    "decode_calls": 147,
+    "peak_rss_kib": 347928,
+    "wasm_heap_capacity_bytes": 536870912,
+    "release_vfs": true,
+    "gc_requested": true,
+    "memory_before_vfs_release": {
+      "rss": 338411520,
+      "heapTotal": 11673600,
+      "heapUsed": 10708080,
+      "external": 618060859,
+      "arrayBuffers": 77328054
+    },
+    "memory_after_gc": {
+      "rss": 268386304,
+      "heapTotal": 13246464,
+      "heapUsed": 10603072,
+      "external": 540906587,
+      "arrayBuffers": 173742
+    },
+    "memory_after_inference": {
+      "rss": 356278272,
+      "heapTotal": 12984320,
+      "heapUsed": 11578896,
+      "external": 542800035,
+      "arrayBuffers": 2067190
+    },
+    "raw_transcript_digest": "217e5e7ab2b54238bb6e0c6b64bd846af8eb08a0ae8861ebfb25e25adc55cfe1",
+    "partial_trace_digest": "bcd72bcaffebb7aae7c14f9a70b5fde65a10a672fc0b3a62c1ff363cb1d1ffba"
+  },
+  "variant_screens": {
+    "a": {
+      "clips": 18,
+      "duration_seconds": 83.81600000000002,
+      "threads": 1,
+      "chunk_ms": 100,
+      "load_seconds": 6.382142274,
+      "decode_seconds": 14.508333314999998,
+      "cpu_seconds": 14.490885,
+      "rtf": 0.17309741952610475,
+      "cpu_rtf": 0.1728892454901212,
+      "p50_ms": 777.6257210000003,
+      "p95_ms": 966.558691000002,
+      "first_partial_audio_p50_s": 0.8,
+      "first_partial_audio_p95_s": 2.1,
+      "partial_changes": 109,
+      "decode_calls": 147,
+      "peak_rss_kib": 420232,
+      "wasm_heap_capacity_bytes": 536870912,
+      "release_vfs": true,
+      "gc_requested": true,
+      "memory_before_vfs_release": {
+        "rss": 430186496,
+        "heapTotal": 11411456,
+        "heapUsed": 10786656,
+        "external": 617605316,
+        "arrayBuffers": 76872511
+      },
+      "memory_after_gc": {
+        "rss": 360693760,
+        "heapTotal": 13246464,
+        "heapUsed": 10683048,
+        "external": 540906587,
+        "arrayBuffers": 173742
+      },
+      "memory_after_inference": {
+        "rss": 371441664,
+        "heapTotal": 12984320,
+        "heapUsed": 11309216,
+        "external": 542922503,
+        "arrayBuffers": 2189658
+      },
+      "raw_transcript_digest": "96486d5d1db80026e3e047afb1d35007efdafe5e82686e393bf3b553eeca9a53",
+      "partial_trace_digest": "577d385c433c26db7cc0724b18b32cdbf6f19cd15a1baf7db2907e387185f3c4"
+    },
+    "f": {
+      "clips": 18,
+      "duration_seconds": 83.81600000000002,
+      "threads": 1,
+      "chunk_ms": 100,
+      "load_seconds": 5.083538513000001,
+      "decode_seconds": 16.405159466000004,
+      "cpu_seconds": 16.344991999999998,
+      "rtf": 0.19572825553593587,
+      "cpu_rtf": 0.195010403741529,
+      "p50_ms": 896.5058119999994,
+      "p95_ms": 1183.376092999999,
+      "first_partial_audio_p50_s": 0.8,
+      "first_partial_audio_p95_s": 2.1,
+      "partial_changes": 109,
+      "decode_calls": 147,
+      "peak_rss_kib": 425608,
+      "wasm_heap_capacity_bytes": 536870912,
+      "release_vfs": true,
+      "gc_requested": true,
+      "memory_before_vfs_release": {
+        "rss": 435691520,
+        "heapTotal": 14819328,
+        "heapUsed": 10774408,
+        "external": 617908662,
+        "arrayBuffers": 77175857
+      },
+      "memory_after_gc": {
+        "rss": 365916160,
+        "heapTotal": 15343616,
+        "heapUsed": 10677528,
+        "external": 540906587,
+        "arrayBuffers": 173742
+      },
+      "memory_after_inference": {
+        "rss": 377450496,
+        "heapTotal": 12984320,
+        "heapUsed": 11217344,
+        "external": 541283435,
+        "arrayBuffers": 550590
+      },
+      "raw_transcript_digest": "217e5e7ab2b54238bb6e0c6b64bd846af8eb08a0ae8861ebfb25e25adc55cfe1",
+      "partial_trace_digest": "bcd72bcaffebb7aae7c14f9a70b5fde65a10a672fc0b3a62c1ff363cb1d1ffba"
+    },
+    "g": {
+      "clips": 18,
+      "duration_seconds": 83.81600000000002,
+      "threads": 1,
+      "chunk_ms": 100,
+      "load_seconds": 5.801519996,
+      "decode_seconds": 15.054706262999996,
+      "cpu_seconds": 15.046829,
+      "rtf": 0.17961613848191268,
+      "cpu_rtf": 0.17952215567433422,
+      "p50_ms": 793.5241480000004,
+      "p95_ms": 1266.9960580000006,
+      "first_partial_audio_p50_s": 0.8,
+      "first_partial_audio_p95_s": 2.1,
+      "partial_changes": 109,
+      "decode_calls": 147,
+      "peak_rss_kib": 347028,
+      "wasm_heap_capacity_bytes": 536870912,
+      "release_vfs": true,
+      "gc_requested": true,
+      "memory_before_vfs_release": {
+        "rss": 320327680,
+        "heapTotal": 14819328,
+        "heapUsed": 10706216,
+        "external": 617710127,
+        "arrayBuffers": 76977322
+      },
+      "memory_after_gc": {
+        "rss": 250769408,
+        "heapTotal": 15343616,
+        "heapUsed": 10602768,
+        "external": 540906587,
+        "arrayBuffers": 173742
+      },
+      "memory_after_inference": {
+        "rss": 355356672,
+        "heapTotal": 12984320,
+        "heapUsed": 11568560,
+        "external": 542800035,
+        "arrayBuffers": 2067190
+      },
+      "raw_transcript_digest": "217e5e7ab2b54238bb6e0c6b64bd846af8eb08a0ae8861ebfb25e25adc55cfe1",
+      "partial_trace_digest": "bcd72bcaffebb7aae7c14f9a70b5fde65a10a672fc0b3a62c1ff363cb1d1ffba"
+    },
+    "d": {
+      "clips": 18,
+      "duration_seconds": 83.81600000000002,
+      "threads": 1,
+      "chunk_ms": 100,
+      "load_seconds": 4.276665242,
+      "decode_seconds": 14.998281198,
+      "cpu_seconds": 14.994153000000003,
+      "rtf": 0.17894293688555882,
+      "cpu_rtf": 0.17889368378352583,
+      "p50_ms": 778.8181320000003,
+      "p95_ms": 1281.7865890000003,
+      "first_partial_audio_p50_s": 0.8,
+      "first_partial_audio_p95_s": 2.1,
+      "partial_changes": 109,
+      "decode_calls": 147,
+      "peak_rss_kib": 351496,
+      "wasm_heap_capacity_bytes": 536870912,
+      "release_vfs": true,
+      "gc_requested": true,
+      "memory_before_vfs_release": {
+        "rss": 333766656,
+        "heapTotal": 14557184,
+        "heapUsed": 10684192,
+        "external": 617734930,
+        "arrayBuffers": 77002125
+      },
+      "memory_after_gc": {
+        "rss": 264216576,
+        "heapTotal": 15343616,
+        "heapUsed": 10587344,
+        "external": 540906587,
+        "arrayBuffers": 173742
+      },
+      "memory_after_inference": {
+        "rss": 359931904,
+        "heapTotal": 12984320,
+        "heapUsed": 11342816,
+        "external": 542017543,
+        "arrayBuffers": 1284698
+      },
+      "raw_transcript_digest": "217e5e7ab2b54238bb6e0c6b64bd846af8eb08a0ae8861ebfb25e25adc55cfe1",
+      "partial_trace_digest": "bcd72bcaffebb7aae7c14f9a70b5fde65a10a672fc0b3a62c1ff363cb1d1ffba"
+    }
+  },
+  "generation3_builds": {
+    "f": {
+      "counts": {
+        "gather_replaced": 439,
+        "dead_Shape": 439,
+        "dead_Constant": 391,
+        "eligible_shapes": 493,
+        "hoisted_ops": 2,
+        "hoisted_initializers": 30,
+        "hints_restored": 7933
+      },
+      "nodes": 9168,
+      "bytes": 69949947,
+      "sha256": "d4d1631bca57b9bf40b9f152a49da334777493c2b97d97ff9aa145df741f91a9"
+    },
+    "g": {
+      "counts": {
+        "metadata_only": true
+      },
+      "nodes": 10435,
+      "bytes": 69751412,
+      "sha256": "a2ef6f94d97e731d8d258d5013b97b024778c658be890f55d6be876f6c45ca49"
+    }
+  },
+  "diagnostic_a": {
+    "final_mismatch_files": [
+      "audio12.wav",
+      "audio13.wav",
+      "audio8.wav"
+    ],
+    "partial_mismatch_files": [
+      "audio11.wav",
+      "audio12.wav",
+      "audio13.wav",
+      "audio8.wav"
+    ],
+    "texts_saved": false
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "clips": 65,
+  "source_groups": 13,
+  "duration_seconds": 396.0,
+  "word_errors": 251,
+  "reference_words": 1432,
+  "parity": true,
+  "data_sha256": "4b2068fb5caa8ee9ba1933a84a8927a2b88f6a2ab101a99f9706e60cf392f998",
+  "baseline_encoder_sha256": "77f296c1b90146325aa00184898945d67d6482c16d58ceca8f63b9df706607e9",
+  "candidate_encoder_sha256": "738c34bae4c55ed115db63b4f5324b2d43f4b9baddf62eda5f567cf2f661904d",
+  "evaluator_sha256": "de4550d00f292402a5311af074aca67789ef3b571c1c26e2d9e0fd95d616c16c",
+  "metrics": {
+    "decode_seconds": {
+      "baseline": 27.52209500659951,
+      "candidate": 25.295763082599727,
+      "baseline_median": 26.94178805199863,
+      "candidate_median": 24.973234502999503,
+      "paired_delta": [
+        -1.5953056000003016,
+        -2.779624619999481,
+        -1.9492642219991012,
+        -2.7248767759999737,
+        -2.082588402000056
+      ],
+      "upper_delta": -1.892011559599996,
+      "method": "paired_ci",
+      "confidence": 0.95,
+      "n_pairs": 5
+    },
+    "p95_ms": {
+      "baseline": 570.2286969999932,
+      "candidate": 513.2675552000819,
+      "baseline_median": 561.2498000000414,
+      "candidate_median": 514.3401900002118,
+      "paired_delta": [
+        14.79980399994929,
+        -56.546071999946435,
+        -59.950225999955364,
+        -67.63861299964447,
+        -115.4706019999594
+      ],
+      "upper_delta": -27.7419605999512,
+      "method": "paired_ci",
+      "confidence": 0.95,
+      "n_pairs": 5
+    },
+    "peak_rss_kib": {
+      "baseline": 188739.2,
+      "candidate": 173374.4,
+      "baseline_median": 188816,
+      "candidate_median": 173468,
+      "paired_delta": [
+        -13560,
+        -15348,
+        -16616,
+        -13604,
+        -17696
+      ],
+      "upper_delta": -14188.8,
+      "method": "paired_ci",
+      "confidence": 0.95,
+      "n_pairs": 5
+    },
+    "load_seconds": {
+      "baseline": 3.4168465175999474,
+      "candidate": 1.166597010999999,
+      "baseline_median": 3.3153879589999633,
+      "candidate_median": 1.1285453129999041,
+      "paired_delta": [
+        -1.9647038989999146,
+        -2.3564539440001226,
+        -2.2770964639998965,
+        -2.5658836229999906,
+        -2.087109602999817
+      ],
+      "upper_delta": -2.092016189599917,
+      "method": "paired_ci",
+      "confidence": 0.95,
+      "n_pairs": 5
+    },
+    "wer_pp": {
+      "baseline": 17.527932960893857,
+      "candidate": 17.527932960893857,
+      "upper_delta": 0.0,
+      "method": "exact",
+      "n_pairs": 65
+    },
+    "cer_pp": {
+      "baseline": 14.843915905712466,
+      "candidate": 14.843915905712466,
+      "upper_delta": 0.0,
+      "method": "exact",
+      "n_pairs": 65
+    }
+  },
+  "pairs": [
+    {
+      "base": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 3.2878529369999114,
+        "decode_seconds": 26.568540102999805,
+        "cpu_seconds": 26.542397273999992,
+        "rtf": 0.06709227298737325,
+        "cpu_rtf": 0.06702625574242423,
+        "p50_ms": 386.4054279999891,
+        "p95_ms": 518.2927280000058,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 187820,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      },
+      "candidate": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 1.3231490379999968,
+        "decode_seconds": 24.973234502999503,
+        "cpu_seconds": 24.943797964000005,
+        "rtf": 0.063063723492423,
+        "cpu_rtf": 0.06298938879797981,
+        "p50_ms": 356.5471230000412,
+        "p95_ms": 533.0925319999551,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 174260,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      }
+    },
+    {
+      "candidate": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 1.1183393559999786,
+        "decode_seconds": 24.05591526200044,
+        "cpu_seconds": 24.022762598000003,
+        "rtf": 0.060747260762627375,
+        "cpu_rtf": 0.060663541914141424,
+        "p50_ms": 358.03300999998555,
+        "p95_ms": 480.8137730001363,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 173468,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      },
+      "base": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 3.4747933000001012,
+        "decode_seconds": 26.83553988199992,
+        "cpu_seconds": 26.831822188999983,
+        "rtf": 0.06776651485353516,
+        "cpu_rtf": 0.06775712673989895,
+        "p50_ms": 389.7016819998953,
+        "p95_ms": 537.3598450000827,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 188816,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      }
+    },
+    {
+      "base": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 3.3117694559998654,
+        "decode_seconds": 26.94178805199863,
+        "cpu_seconds": 26.935053718999995,
+        "rtf": 0.06803481831312785,
+        "cpu_rtf": 0.06801781242171716,
+        "p50_ms": 397.116836999885,
+        "p95_ms": 561.2498000000414,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 189576,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      },
+      "candidate": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 1.0346729919999689,
+        "decode_seconds": 24.992523829999527,
+        "cpu_seconds": 24.958055316000003,
+        "rtf": 0.06311243391414022,
+        "cpu_rtf": 0.06302539221212122,
+        "p50_ms": 363.5111680000591,
+        "p95_ms": 501.29957400008607,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 172960,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      }
+    },
+    {
+      "candidate": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 1.1285453129999041,
+        "decode_seconds": 24.866102678000516,
+        "cpu_seconds": 24.85316513899999,
+        "rtf": 0.06279318858080939,
+        "cpu_rtf": 0.06276051802777775,
+        "p50_ms": 362.13493900004323,
+        "p95_ms": 514.3401900002118,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 174164,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      },
+      "base": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 3.6944289359998947,
+        "decode_seconds": 27.59097945400049,
+        "cpu_seconds": 27.583718741,
+        "rtf": 0.06967419054040527,
+        "cpu_rtf": 0.06965585540656566,
+        "p50_ms": 396.3182229999802,
+        "p95_ms": 581.9788029998563,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 187768,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      }
+    },
+    {
+      "base": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 3.3153879589999633,
+        "decode_seconds": 29.673627541998712,
+        "cpu_seconds": 29.65130616800001,
+        "rtf": 0.07493340288383513,
+        "cpu_rtf": 0.0748770357777778,
+        "p50_ms": 438.22363499998573,
+        "p95_ms": 652.2623089999797,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 189716,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      },
+      "candidate": {
+        "clips": 65,
+        "speaker_groups": 13,
+        "duration_seconds": 396.0,
+        "threads": 1,
+        "chunk_ms": 100,
+        "load_seconds": 1.2282783560001462,
+        "decode_seconds": 27.591039139998657,
+        "cpu_seconds": 27.569351480999998,
+        "rtf": 0.06967434126262287,
+        "cpu_rtf": 0.06961957444696969,
+        "p50_ms": 409.215278000147,
+        "p95_ms": 536.7917070000203,
+        "first_partial_audio_p50_s": 0.8,
+        "first_partial_audio_p95_s": 1.5,
+        "first_partial_clips": 65,
+        "partial_changes": 524,
+        "decode_calls": 677,
+        "peak_rss_kib": 172020,
+        "raw_transcript_digest": "461b97dbeb448ab33dc17bf8ad3aa2de07ecfa9008abcaa1117d0536b73b92da",
+        "partial_trace_digest": "f54f5c448917cd38e8c17f6b16d599b5356c5063069540c1151d2f515cecc86d",
+        "word_errors": 251,
+        "reference_words": 1432,
+        "WER": 0.17527932960893855,
+        "CER": 0.14843915905712465,
+        "critical_cues": {
+          "negation": {
+            "hits": 17,
+            "missed": 0,
+            "inserted": 1
+          },
+          "numeric_literal": {
+            "hits": 0,
+            "missed": 2,
+            "inserted": 0
+          },
+          "unit": {
+            "hits": 1,
+            "missed": 1,
+            "inserted": 0
+          },
+          "spoken_numeric_cues": {
+            "hits": 27,
+            "missed": 3,
+            "inserted": 5
+          },
+          "laterality": {
+            "hits": 5,
+            "missed": 0,
+            "inserted": 1
+          }
+        }
+      }
+    }
+  ]
+}

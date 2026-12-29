@@ -1,0 +1,109 @@
+{
+  "verdict": "pass",
+  "common_improvements": [
+    "decode_seconds",
+    "load_seconds",
+    "p95_ms",
+    "peak_rss_kib"
+  ],
+  "reasons": [],
+  "stages": {
+    "search": {
+      "wer_pp": {
+        "delta": 0.0,
+        "upper_delta": 0.0,
+        "meaningful_gain": false
+      },
+      "cer_pp": {
+        "delta": 0.0,
+        "upper_delta": 0.0,
+        "meaningful_gain": false
+      },
+      "decode_seconds": {
+        "delta": -1.9427759191998568,
+        "upper_delta": -1.5055474519998142,
+        "meaningful_gain": true
+      },
+      "p95_ms": {
+        "delta": -58.61074819995338,
+        "upper_delta": -32.048527799929616,
+        "meaningful_gain": true
+      },
+      "peak_rss_kib": {
+        "delta": -15140.0,
+        "upper_delta": -13503.2,
+        "meaningful_gain": true
+      },
+      "load_seconds": {
+        "delta": -2.7537509922000254,
+        "upper_delta": -2.629986344000008,
+        "meaningful_gain": true
+      }
+    },
+    "fresh": {
+      "wer_pp": {
+        "delta": 0.0,
+        "upper_delta": 0.0,
+        "meaningful_gain": false
+      },
+      "cer_pp": {
+        "delta": 0.0,
+        "upper_delta": 0.0,
+        "meaningful_gain": false
+      },
+      "decode_seconds": {
+        "delta": -2.3244997181997853,
+        "upper_delta": -0.6766693005999513,
+        "meaningful_gain": true
+      },
+      "p95_ms": {
+        "delta": -90.86778680000407,
+        "upper_delta": -28.840722200038726,
+        "meaningful_gain": true
+      },
+      "peak_rss_kib": {
+        "delta": -15152.0,
+        "upper_delta": -14624.0,
+        "meaningful_gain": true
+      },
+      "load_seconds": {
+        "delta": -2.387563306200013,
+        "upper_delta": -2.245857484400017,
+        "meaningful_gain": true
+      }
+    },
+    "sealed": {
+      "wer_pp": {
+        "delta": 0.0,
+        "upper_delta": 0.0,
+        "meaningful_gain": false
+      },
+      "cer_pp": {
+        "delta": 0.0,
+        "upper_delta": 0.0,
+        "meaningful_gain": false
+      },
+      "decode_seconds": {
+        "delta": -2.2263319239997834,
+        "upper_delta": -1.892011559599996,
+        "meaningful_gain": true
+      },
+      "p95_ms": {
+        "delta": -56.961141799911275,
+        "upper_delta": -27.7419605999512,
+        "meaningful_gain": true
+      },
+      "peak_rss_kib": {
+        "delta": -15364.800000000017,
+        "upper_delta": -14188.8,
+        "meaningful_gain": true
+      },
+      "load_seconds": {
+        "delta": -2.2502495065999484,
+        "upper_delta": -2.092016189599917,
+        "meaningful_gain": true
+      }
+    }
+  },
+  "note": "Technical verdict on supplied independent evidence only; not deployment approval."
+}
