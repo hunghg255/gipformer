@@ -213,3 +213,7 @@ This repository is licensed under the [CC BY-NC 4.0](https://creativecommons.org
 - [icefall](https://github.com/k2-fsa/icefall)
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
 
+
+## Model Evolver · Streaming V5 (nghiên cứu)
+
+Xem [hồ sơ nghiên cứu V5](evolution/README.md) và benchmark đối chứng native CPU. Bản V5 không bật trên playground; kiểm tra WASM không đạt parity. Model streaming mặc định vẫn giữ nguyên.
